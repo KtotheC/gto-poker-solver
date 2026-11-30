@@ -1,0 +1,10 @@
+[package]
+name = "ps-equity"
+description = "Multiway equity calculator, suit isomorphism and preflop equity tables"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ps-core.workspace = true
+rayon.workspace = true

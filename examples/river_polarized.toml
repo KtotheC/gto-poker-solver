@@ -1,0 +1,16 @@
+# Textbook polarised river. Known answer: IP bets all KK, bluffs 37.5% of 65s
+# (bluffs = 1/3 of the betting range), OOP calls 50% of JJ.
+#   poker-solver solve examples/river_polarized.toml --line check,all-in --hands
+
+board = "Kh Qd 7c 4s 2h"
+oop_range = "JJ"
+ip_range = "KK,65s"
+starting_pot = 100
+effective_stack = 100
+
+iterations = 2000
+target_exploitability_pct = 0.05
+check_every = 200
+
+[river.ip]
+bet = [100]

@@ -1,0 +1,13 @@
+# Hand-written equilibrium for examples/river_polarized.toml (not third-party data).
+# IP bets all KK and bluffs 37.5% of 65s; OOP JJ calls 50%.
+@range OOP JJ:1
+@range IP KK:1,65s:1
+
+@node root | OOP | check | overall 100
+JJ:100
+
+@node check | IP | check,bet100 | overall 35.7,64.3
+KK:0/100 65s:62.5/37.5
+
+@node check,bet100 | OOP | fold,call | overall 50,50
+JJ:50/50

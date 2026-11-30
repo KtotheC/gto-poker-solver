@@ -1,0 +1,24 @@
+[package]
+name = "ps-server"
+description = "Local HTTP server (JSON API + static web UI) for the poker solver"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "poker-solver-server"
+path = "src/main.rs"
+
+[dependencies]
+ps-core.workspace = true
+ps-solver.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "signal"] }
+tower-http = { version = "0.6", features = ["fs"] }
+
+[dev-dependencies]
+toml.workspace = true
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"

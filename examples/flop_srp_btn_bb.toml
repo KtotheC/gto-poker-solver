@@ -1,0 +1,47 @@
+# Flop, single-raised pot: BTN opens 2.5bb, BB calls. 100bb effective.
+# Pot = 2.5 + 2.5 + 0.5 (SB dead) = 5.5bb; 97.5bb behind.
+# Ranges are ILLUSTRATIVE placeholders, not solver output — they will be
+# replaced by our own preflop solutions in a later milestone.
+#
+# Check size first:   poker-solver info  examples/flop_srp_btn_bb.toml
+# Then solve:         poker-solver solve examples/flop_srp_btn_bb.toml --hands
+
+board = "Ks 7d 2c"
+oop_range = "22-JJ,A2s-AQs,K2s-KQs,Q4s-QJs,J6s-JTs,T6s-T9s,96s-98s,85s-87s,74s-76s,63s-65s,53s-54s,43s,A8o-AJo,K9o-KJo,Q9o-QJo,J9o-JTo,T9o,98o"
+ip_range = "22+,A2s+,K2s+,Q5s+,J7s+,T7s+,96s+,86s+,75s+,65s,54s,A5o+,K9o+,Q9o+,J9o+,T9o"
+starting_pot = 5.5
+effective_stack = 97.5
+
+iterations = 1000
+target_exploitability_pct = 0.5
+check_every = 10
+max_raises = 2
+
+[flop.oop]
+raise = [60]
+allin = true
+
+[flop.ip]
+bet = [33, 75]
+raise = [60]
+allin = true
+
+[turn.oop]
+bet = [66]
+raise = [75]
+allin = true
+
+[turn.ip]
+bet = [66]
+raise = [75]
+allin = true
+
+[river.oop]
+bet = [75]
+raise = [75]
+allin = true
+
+[river.ip]
+bet = [75]
+raise = [75]
+allin = true

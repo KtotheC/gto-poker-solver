@@ -1,0 +1,33 @@
+# Turn spot, single-raised pot, BTN (IP) vs BB (OOP), 100bb deep.
+# Flop Ks 7d 2c went check / bet 33% / call. Pot 9.13bb, 95.67bb behind.
+# Ranges are ILLUSTRATIVE placeholders, not solver output.
+
+board = "Ks 7d 2c 9h"
+oop_range = "K2s-KJs,K8o-KJo,77,22,72s,A7s,87s,97s,T9s,98s,T7s,J9s,JTs,QJs,Q9s,A2s-A5s,64s,65s,75s,86s,76s,A9o,T9o,98o"
+ip_range = "AA-QQ,AK,KQ,KJ,KT,K9s,77,99,A7s,87s,98s,T9s,JTs,QJs,A2s-A5s,65s,76s,A9s,ATs,QTs,J9s"
+starting_pot = 9.13
+effective_stack = 95.67
+
+iterations = 1000
+target_exploitability_pct = 0.3
+check_every = 25
+
+[turn.oop]
+bet = [50]
+raise = [75]
+allin = true
+
+[turn.ip]
+bet = [50, 100]
+raise = [75]
+allin = true
+
+[river.oop]
+bet = [50, 100]
+raise = [75]
+allin = true
+
+[river.ip]
+bet = [50, 100]
+raise = [75]
+allin = true

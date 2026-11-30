@@ -1,0 +1,17 @@
+[package]
+name = "ps-cli"
+description = "Command-line front end for the poker solver"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "poker-solver"
+path = "src/main.rs"
+
+[dependencies]
+ps-core.workspace = true
+ps-solver.workspace = true
+ps-equity.workspace = true
+rayon.workspace = true
+serde_json.workspace = true

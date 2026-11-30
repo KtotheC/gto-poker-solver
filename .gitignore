@@ -1,0 +1,23 @@
+/target
+**/*.rs.bk
+*.pdb
+
+# solver outputs
+/out
+*.solve.json
+
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+.claude/settings.local.json
+
+# agent worktrees
+.claude/worktrees/
+
+# third-party reference solutions (local only)
+/data/
+# web UI
+web/node_modules
+web/dist
